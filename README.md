@@ -1,8 +1,8 @@
 # `simlad` — Simulation of Semiconductor Laser Dynamics
 
-[![PyPI version](https://img.shields.io/pypi/v/simlad.svg)](https://pypi.org/project/simlad/1.0.0/)
-[![Python versions](https://img.shields.io/pypi/pyversions/simlad.svg)](https://pypi.org/project/simlad/1.0.0/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![PyPI version](https://img.shields.io/pypi/v/simlad)](https://pypi.org/project/simlad/)
+[![Python versions](https://img.shields.io/pypi/pyversions/simlad)](https://pypi.org/project/simlad/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 
 **`simlad`** is a high-performance, object-oriented Python library for numerical simulation of single-mode semiconductor laser dynamics. Built on top of NumPy, SciPy, and Numba, it integrates deterministic and stochastic rate equations at C-like speed and provides modular models for electrical pump drivers, passive optical components, optical injection locking, and detection systems.
