@@ -1,7 +1,7 @@
 # `simlad` — Simulation of Semiconductor Laser Dynamics
 
-[![PyPI version](https://img.shields.io/pypi/v/simlad.svg)](https://pypi.org/project/simlad/)
-[![Python versions](https://img.shields.io/pypi/pyversions/simlad.svg)](https://pypi.org/project/simlad/)
+[![PyPI version](https://img.shields.io/pypi/v/simlad.svg)](https://pypi.org/project/simlad/1.0.0/)
+[![Python versions](https://img.shields.io/pypi/pyversions/simlad.svg)](https://pypi.org/project/simlad/1.0.0/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 
@@ -12,7 +12,7 @@
 ---
 
 ## Key Features
-
+git add README.md pyproject.toml
 - **Numba-Compiled ODE & SDE Rate Equation Solvers:**
   - Deterministic integration via Explicit Euler (`"euler"`) and 4th-order Runge–Kutta (`"rk4"`).
   - Stochastic integration with 3-channel Langevin spontaneous emission and carrier noise via Euler–Maruyama (`"euler_maruyama"`) and Platen's Stochastic Runge–Kutta (`"srk"`).
