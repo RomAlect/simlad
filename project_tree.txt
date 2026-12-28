@@ -1,0 +1,39 @@
+simlad/
+├── pyproject.toml               # Конфигурация сборки, метаданные для PyPI и зависимости
+├── README.md                    # Описание пакета (будет отображаться на странице PyPI)
+├── LICENSE                      # Лицензия (например, MIT)
+├── .gitignore                   # Исключение __pycache__, dist, .venv и т.д.
+├── src/
+│   └── simlad/
+│       ├── __init__.py          # Публичный API (экспорт всех основных классов и функций)
+│       ├── constants.py         # Физические константы (e, c, h)
+│       ├── exceptions.py        # Кастомные исключения (вместо сообщений ::usage/::error)
+│       ├── models/              # Модели физических объектов (аналог Association-объектов)
+│       │   ├── __init__.py
+│       │   ├── laser.py         # Класс Laser (параметры, порог, прозрачность, таблица в Jupyter)
+│       │   ├── signals.py       # Классы PumpSignal и LaserSignal (с методами нарезки и сложения)
+│       │   └── simulation.py    # Класс SimulationData (результаты, экспорт в CSV/Pandas)
+│       ├── sources/             # Генераторы сигналов накачки
+│       │   ├── __init__.py
+│       │   └── pump.py          # RegularPumpSignal, RandomPumpSignal (на базе scipy.signal)
+│       ├── solvers/             # Вычислительное ядро
+│       │   ├── __init__.py
+│       │   ├── rate_equations.py# Решатели ОДУ/СДУ с @njit (Euler, RK4, Euler-Maruyama, SRK)
+│       │   └── simulator.py     # Класс/функция LDSimulator (связывает Laser, Pump и решатели)
+│       ├── optics/              # Пассивные оптические элементы и теория OIL
+│       │   ├── __init__.py
+│       │   ├── components.py    # Beamsplitter, MZI, OpticalBandpassFilter
+│       │   └── injection.py     # OILBoundaries, cw_lasers_detuning, cw_lasers_power_ratio
+│       ├── detection/           # Детектирование и спектральный анализ
+│       │   ├── __init__.py
+│       │   ├── photodetector.py # Photodetector (фильтрация Бесселя через scipy.signal)
+│       │   └── spectrum.py      # SpectrumAnalyzer (БПФ с оконными функциями)
+│       └── visualization/       # Отрисовка графиков (аналог *Monitor функций)
+│           ├── __init__.py
+│           └── monitors.py      # Функции и методы отрисовки через matplotlib
+├── tests/                       # Юнит-тесты (pytest)
+│   ├── test_laser.py
+│   ├── test_solvers.py
+│   └── test_optics.py
+└── examples/                    # Jupyter-ноутбуки с примерами использования
+    └── quickstart.ipynb
