@@ -1,8 +1,9 @@
 # `simlad` — Simulation of Semiconductor Laser Dynamics
 
-[![PyPI version](https://shields.io)](https://pypi.org)
-[![Python versions](https://shields.io)](https://pypi.org)
-[![License: MIT](https://shields.io)](LICENSE)
+[![PyPI version](https://img.shields.io/pypi/v/simlad.svg)](https://pypi.org/project/simlad/)
+[![Python versions](https://img.shields.io/pypi/pyversions/simlad.svg)](https://pypi.org/project/simlad/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 
 **`simlad`** is a high-performance, object-oriented Python library for numerical simulation of single-mode semiconductor laser dynamics. Built on top of NumPy, SciPy, and Numba, it integrates deterministic and stochastic rate equations at C-like speed and provides modular models for electrical pump drivers, passive optical components, optical injection locking, and detection systems.
 
@@ -38,7 +39,7 @@ pip install simlad
 ### From Source (for development)
 
 ```bash
-git clone https://github.com
+git clone https://github.com/RomAlect/simlad.git
 cd simlad
 python -m venv .venv
 source .venv/bin/activate        # On Windows: .venv\Scripts\Activate.ps1
@@ -143,7 +144,7 @@ If you use `simlad` in academic research, please cite:
   title        = {simlad: Simulation of Semiconductor Laser Dynamics in Python},
   year         = {2026},
   version      = {1.0.0},
-  url          = {https://github.com}
+  url          = {https://github.com/RomAlect/simlad}
 }
 ```
 
